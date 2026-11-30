@@ -1,0 +1,9 @@
+[component]
+name = "pacman-conf"
+description = "Pacman configuration management"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+category = "system"
+provides = ["pacman-config", "repository-management", "siglevel"]
+depends = []
+entrypoint = "sigmaos-pacman-conf"
