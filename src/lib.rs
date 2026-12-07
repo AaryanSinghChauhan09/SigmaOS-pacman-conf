@@ -85,12 +85,19 @@ impl PacmanConf {
             }
             let content = fs::read_to_string(&state_path)?;
             if let Ok(p) = serde_json::from_str::<Persist>(&content) {
-                for r in p.repositories { repositories.insert(r.name.clone(), r); }
+                for r in p.repositories {
+                    repositories.insert(r.name.clone(), r);
+                }
                 options = p.options;
             }
         }
 
-        Ok(Self { repositories, options, config_path, state_path })
+        Ok(Self {
+            repositories,
+            options,
+            config_path,
+            state_path,
+        })
     }
 
     pub fn save(&self) -> Result<(), PacmanConfError> {
@@ -99,8 +106,13 @@ impl PacmanConf {
             repositories: Vec<&'a Repository>,
             options: &'a [ConfigOption],
         }
-        if let Some(parent) = self.state_path.parent() { fs::create_dir_all(parent)?; }
-        let p = Persist { repositories: self.repositories.values().collect(), options: &self.options };
+        if let Some(parent) = self.state_path.parent() {
+            fs::create_dir_all(parent)?;
+        }
+        let p = Persist {
+            repositories: self.repositories.values().collect(),
+            options: &self.options,
+        };
         fs::write(&self.state_path, serde_json::to_string_pretty(&p)?)?;
         Ok(())
     }
@@ -110,7 +122,9 @@ impl PacmanConf {
     }
 
     pub fn remove_repository(&mut self, name: &str) -> Result<(), PacmanConfError> {
-        self.repositories.remove(name).ok_or_else(|| PacmanConfError::RepoNotFound(name.to_string()))?;
+        self.repositories
+            .remove(name)
+            .ok_or_else(|| PacmanConfError::RepoNotFound(name.to_string()))?;
         Ok(())
     }
 

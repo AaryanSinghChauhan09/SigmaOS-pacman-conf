@@ -36,7 +36,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     match args[1].as_str() {
         "add-repo" => {
-            if args.len() < 4 { eprintln!("Usage: {} add-repo <name> <siglevel>", args[0]); process::exit(1); }
+            if args.len() < 4 {
+                eprintln!("Usage: {} add-repo <name> <siglevel>", args[0]);
+                process::exit(1);
+            }
             let repo = Repository {
                 name: args[2].clone(),
                 sig_level: parse_siglevel(&args[3]),
@@ -49,7 +52,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             println!("Repository added");
         }
         "remove-repo" => {
-            if args.len() < 3 { eprintln!("Usage: {} remove-repo <name>", args[0]); process::exit(1); }
+            if args.len() < 3 {
+                eprintln!("Usage: {} remove-repo <name>", args[0]);
+                process::exit(1);
+            }
             conf.remove_repository(&args[2])?;
             conf.save()?;
             println!("Repository removed");
@@ -60,7 +66,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             }
         }
         "add-option" => {
-            if args.len() < 5 { eprintln!("Usage: {} add-option <key> <value> <section>", args[0]); process::exit(1); }
+            if args.len() < 5 {
+                eprintln!("Usage: {} add-option <key> <value> <section>", args[0]);
+                process::exit(1);
+            }
             conf.add_option(ConfigOption {
                 key: args[2].clone(),
                 value: args[3].clone(),
@@ -70,7 +79,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             println!("Option added");
         }
         "remove-option" => {
-            if args.len() < 3 { eprintln!("Usage: {} remove-option <key>", args[0]); process::exit(1); }
+            if args.len() < 3 {
+                eprintln!("Usage: {} remove-option <key>", args[0]);
+                process::exit(1);
+            }
             conf.remove_option(&args[2]);
             conf.save()?;
             println!("Option removed");
