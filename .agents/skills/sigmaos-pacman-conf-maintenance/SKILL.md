@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pacman-conf-maintenance
-description: Maintain SigmaOS-pacman-conf (system): Pacman configuration management
+description: "Maintain SigmaOS-pacman-conf (system): Pacman configuration management"
 ---
 
 # SigmaOS-pacman-conf Maintenance & Parity Skill
