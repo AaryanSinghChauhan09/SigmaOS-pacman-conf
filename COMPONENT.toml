@@ -7,3 +7,6 @@ category = "system"
 provides = ["pacman-config", "repository-management", "siglevel"]
 depends = []
 entrypoint = "sigmaos-pacman-conf"
+
+[maturity]
+status = "implemented"
