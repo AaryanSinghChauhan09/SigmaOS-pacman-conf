@@ -26,4 +26,4 @@ sigmaos-pacman-conf path
 
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
 - [SigmaOS-reflector](https://github.com/AaryanSinghChauhan09/SigmaOS-reflector)
-- [SigmaOS-mirrorlist](https://github.com/AaryanSinghChauhan09/SigmaOS-mirrorlist)
+- [SigmaOS-mirrorlist](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror-sync)
