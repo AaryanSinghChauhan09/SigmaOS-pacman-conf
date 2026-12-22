@@ -24,6 +24,6 @@ sigmaos-pacman-conf path
 
 ## See Also
 
-- [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
-- [SigmaOS-reflector](https://github.com/AaryanSinghChauhan09/SigmaOS-reflector)
-- [SigmaOS-mirrorlist](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror-sync)
+- [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman) — Universal Pacman wrapper for SigmaOS. Delegates to the system's pacman while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Generates /etc/pacman.d/sigmaos.conf with core/extra mirrors if needed.
+- [SigmaOS-reflector](https://github.com/AaryanSinghChauhan09/SigmaOS-reflector) — Mirror reflector service for SigmaOS with latency-based mirror ranking
+- [SigmaOS-mirror-sync](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror-sync) — mirror-sync port — pacman mirror selection
