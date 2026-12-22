@@ -6,7 +6,7 @@ Pacman configuration management
 
 SigmaOS-pacman-conf is a SigmaOS component. **Category:** system
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-pacman-conf`
 
 **Depends on:** (none)
 

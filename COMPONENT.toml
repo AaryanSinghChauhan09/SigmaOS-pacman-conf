@@ -8,5 +8,9 @@ provides = ["pacman-config", "repository-management", "siglevel"]
 depends = []
 entrypoint = "sigmaos-pacman-conf"
 
+[contract]
+provides = ["sigmaos-pacman-conf"]
+depends_on = []
+
 [maturity]
 status = "implemented"
