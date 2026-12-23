@@ -13,4 +13,4 @@ provides = ["sigmaos-pacman-conf"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
