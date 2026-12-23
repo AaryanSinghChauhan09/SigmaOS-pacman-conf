@@ -5,12 +5,10 @@ version = "0.1.0"
 language = "rust"
 license = "GPL-3.0-or-later"
 category = "system"
-provides = ["pacman-config", "repository-management", "siglevel"]
-depends = []
 entrypoint = "sigmaos-pacman-conf"
 
 [contract]
-provides = ["sigmaos-pacman-conf"]
+provides = ["sigmaos-pacman-conf", "pacman-config", "repository-management", "siglevel"]
 depends_on = []
 
 [maturity]
