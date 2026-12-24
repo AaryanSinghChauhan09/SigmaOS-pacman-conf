@@ -11,7 +11,7 @@ Apply this skill when aligning `SigmaOS-pacman-conf` (`Package Management & Dist
 
 - **Debian Benchmark:** Debian `trixie` `dpkg`, `apt` 3.0 EDSP, `deb822` `.sources` with `signed-by=`, `sbuild`, `lintian`, and `SOURCE_DATE_EPOCH`
 - **Linux Mint Benchmark:** Linux Mint `mintupdate` safety levels, `apt-mint` policy pinning, and `mintinstall` curated catalog UX
-- **Contract:** `provides`: `sigmaos-pacman-conf` · `depends_on`: none
+- **Contract:** `provides`: `sigmaos-pacman-conf`, `pacman-config`, `repository-management`, `siglevel` · `depends_on`: none
 
 ## 2. Packaging, FHS & Identity Rules
 
